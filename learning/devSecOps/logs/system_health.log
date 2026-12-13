@@ -1,0 +1,19 @@
+2026-12-10 15:13:26,674 - INFO - ----System Check---
+2026-12-10 15:13:26,674 - INFO - Checking: Disk Usage
+2026-12-10 15:13:26,674 - INFO - Executing command: ['df', '-h']
+2026-12-10 15:13:26,675 - INFO - Output: Filesystem            Size  Used Avail Use% Mounted on
+overlay               224G  4.5G  208G   3% /
+tmpfs                  64M     0   64M   0% /dev
+shm                    64M     0   64M   0% /dev/shm
+/run/host_mark/Users  229G  168G   61G  74% /workspace
+/dev/vda1             224G  4.5G  208G   3% /etc/hosts
+tmpfs                 4.0K     0  4.0K   0% /proc/scsi
+
+2026-12-10 15:13:26,676 - INFO - Disk Usage completed successfully
+2026-12-10 15:13:26,676 - INFO - Checking: Memory Usage
+2026-12-10 15:13:26,676 - INFO - Executing command: ['free', '-h']
+2026-12-10 15:13:26,678 - INFO - Output:                total        used        free      shared  buff/cache   available
+Mem:           3.8Gi       596Mi       1.5Gi        13Mi       2.0Gi       3.2Gi
+Swap:          1.0Gi          0B       1.0Gi
+
+2026-12-10 15:13:26,678 - INFO - Memory Usage completed successfully

@@ -1,0 +1,4 @@
+2026-12-08 11:00:01 INFO SSH service started
+2026-12-08 11:01:05 ERROR Failed login attempt
+2026-12-08 11:02:10 INFO User authenticated
+2026-12-08 11:03:15 ERROR Invalid authentication token

@@ -1,0 +1,6 @@
+2026-12-08 10:00:01 INFO Application started
+2026-12-08 10:01:05 INFO User login successful
+2026-12-08 10:02:10 ERROR Database connection failed
+2026-12-08 10:03:15 WARNING High memory utilization
+2026-12-08 10:04:20 ERROR Authentication failed
+2026-12-08 10:05:30 INFO Application health check passed
