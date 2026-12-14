@@ -30,7 +30,7 @@ def positional_encoding(seq_len, d_model):
     # Formula:
     # 1 / (10000 ** (2 * floor(i / 2) / d_model))
     angle_rates = 1 / np.power(10000, 2 * (dimensions//2) / np.float32(d_model))
-    print("angle rates", angle_rates)
+    # print("angle rates", angle_rates)
 
     # TODO 4:
     # Calculate position angles.
@@ -38,7 +38,7 @@ def positional_encoding(seq_len, d_model):
     # Shape should be (seq_len, d_model).
     # Shape: (seq_len, 1) * (1, d_model) -> (seq_len, d_model)
     angles = positions * angle_rates
-    print("angles", angles)
+    # print("angles", angles)
 
     # TODO 5:
     # Create an empty positional encoding matrix.

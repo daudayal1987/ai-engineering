@@ -21,6 +21,9 @@ def multi_head_attention(X, num_heads, seed=42):
     sequence_length, d_model = X.shape
 
     # Validate dimensions
+    if num_heads <= 0:
+        raise ValueError("Number of heads must be a positive integer")
+    
     if d_model % num_heads != 0:
         raise ValueError(
             "d_model must be divisible by num_heads"
@@ -60,7 +63,7 @@ def multi_head_attention(X, num_heads, seed=42):
 
     # TODO 5:
     # Concatenate all head outputs along the feature axis.
-    print(f"head_outputs {np.asarray(head_outputs)}, shape = {np.asarray(head_outputs).shape}")
+    # print(f"head_outputs {np.asarray(head_outputs)}, shape = {np.asarray(head_outputs).shape}")
     concatenated = np.concatenate(head_outputs, axis=1)
 
     # TODO 6:
